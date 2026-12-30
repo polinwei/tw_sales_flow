@@ -28,7 +28,7 @@ wheels = [
 ]
 
 [[package]]
-name = "tw-sales-flow"
+name = "tw_sales_flow"
 version = "0.1.0"
 source = { editable = "." }
 
