@@ -3,6 +3,15 @@ revision = 5
 requires-python = ">=3.15.3"
 
 [[package]]
+name = "odoo-stubs"
+version = "0.1.dev0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/dd/9c/2a67b78ab9bf93a7bf7bacab55e5ec5da8922acf8e83673f34a5533328ab/odoo-stubs-0.1.dev0.tar.gz", hash = "sha256:fc23733c999bb37c58ceb6a34829310dd9b08acb545576e508e4822268221620", size = 2349, upload-time = "2021-09-15T22:11:22.322Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f3/55/cfe17493349c775c751ce30121bc4a4476e24fef549241ba3e63452af07c/odoo_stubs-0.1.dev0-py3-none-any.whl", hash = "sha256:fcc770a0b67d7b16eb539e1e47dc6d3a84e46313a0025de90383b1da95b55464", size = 2274, upload-time = "2021-09-15T22:11:23.559Z" },
+]
+
+[[package]]
 name = "ruff"
 version = "0.17.8"
 source = { registry = "https://pypi.org/simple" }
@@ -28,16 +37,20 @@ wheels = [
 ]
 
 [[package]]
-name = "tw_sales_flow"
+name = "tw-sales-flow"
 version = "0.1.0"
 source = { editable = "." }
 
 [package.dev-dependencies]
 dev = [
+    { name = "odoo-stubs" },
     { name = "ruff" },
 ]
 
 [package.metadata]
 
 [package.metadata.requires-dev]
-dev = [{ name = "ruff", specifier = ">=0.17.8" }]
+dev = [
+    { name = "odoo-stubs", specifier = ">=0.1.dev0" },
+    { name = "ruff", specifier = ">=0.17.8" },
+]
