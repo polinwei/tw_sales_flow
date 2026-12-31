@@ -15,6 +15,7 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "odoo-stubs>=0.1.dev0",
     "ruff>=0.17.8",
 ]
 
